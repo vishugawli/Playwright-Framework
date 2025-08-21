@@ -1,0 +1,6 @@
+{
+    "wrong_password" : "WrongPassword",
+    "wrong_username" : "absc@udsh.com",
+    "invalid_creds_pwd" : "Your account or password is incorrect. If you don't remember your password, reset it now.",
+    "invalid_creds_username" : "We couldn't find an account with that username."
+}

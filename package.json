@@ -1,0 +1,27 @@
+{
+  "name": "atoms_automation_framework",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test_dev": "cross-env ENV_NAME=dev npx.cmd playwright test",
+    "test_fat": "cross-env ENV_NAME=fat npx.cmd playwright test",
+    "test_dev_ch_headed": "cross-env ENV_NAME=dev npx.cmd playwright test --project=chromium --headed",
+    "test_dev_fr_headed": "cross-env ENV_NAME=dev npx.cmd playwright test --project=firefox --headed",
+    "test_fat_ch_headed": "cross-env ENV_NAME=fat npx.cmd playwright test --project=chromium --headed",
+    "test_dev_ch_headless": "cross-env ENV_NAME=dev npx.cmd playwright test --project=chromium",
+    "test_dev_fr_headless": "cross-env ENV_NAME=dev npx.cmd playwright test --project=firefox"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.1.0"
+  },
+  "dependencies": {
+    "cross-env": "^7.0.3",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.2.1"
+  }
+}
